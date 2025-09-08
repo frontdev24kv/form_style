@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create an accaunt</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <main class="main">
+      <section class="section">
+        <div class="side">
+          <h2 class="title_2">Create an Account</h2>
+          <form>
+            <div class="row">
+              <div class="col">
+                <label class="form_label"
+                  >First Name
+                  <input type="text" class="form_input" />
+                </label>
+              </div>
+              <div class="col">
+                <label class="form_label"
+                  >Last Name
+                  <input type="text" class="form_input" />
+                </label>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col full">
+                <label class="form_label"
+                  >E-mail
+                  <input type="email" class="form_input" />
+                </label>
+                <p class="form_message">
+                  We'll never share your email with anyone else.
+                </p>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col width_auto mr20">
+                <label class="form_label d_flex">
+                  <input type="radio" name="gender" />
+                  <span class="custom_btn"></span>Male
+                </label>
+              </div>
+              <div class="col width_auto">
+                <label class="form_label d_flex">
+                  <input type="radio" name="gender" />
+                  <span class="custom_btn"></span>Female
+                </label>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col">
+                <label class="form_label d_block">Country</label>
+                <select class="form_select" name="" id="">
+                  <option selected>Select</option>
+                  <option value="usa">USA</option>
+                  <option value="Canada">Canada</option>
+                </select>
+              </div>
+              <div class="col">
+                <label for="" class="form_label"
+                  >City
+                  <input type="text" class="form_input" />
+                </label>
+              </div>
+            </div>
+            <button class="btn btn_full">Sign Up</button>
+            <p class="terms">
+              By clicking the 'Sign Up' button, you confirm that you accept our
+              <br />
+              <a href="#">Terms of Use</a>
+              and
+              <a href="#">Privacy Policy</a> .
+            </p>
+            <p class="form_label text_center">
+              Have an account? <a href="#" class="fw500">Log In</a>
+            </p>
+          </form>
+        </div>
+        <div class="side">
+          <h2 class="title_2">Profile</h2>
+          <form>
+            <div class="image_wrapper">
+              <div class="image_user">
+
+                <img src="./img/Image.png" alt="photo" />
+              </div>
+              
+              <div class="upload_box">
+                <label>
+                  <input type="file" />
+                  <div class="icon_box camera"></div>
+                </label>
+                <p class="upload_info">Up to 1 MB (300x300 px)</p>
+              </div>
+                <div class="trash icon_box icon_box_small"></div>
+            </div>
+            <div class="row">
+              <div class="col">
+                <label class="form_label">
+                  Name
+                  <input type="text" class="form_input" />
+                </label>
+              </div>
+              <div class="col">
+                <label class="form_label">
+                  E-mail
+                  <input type="email" class="form_input" />
+                </label>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col">
+                <label class="form_label d_block">Country</label>
+                <select class="form_select" name="" id="">
+                  <option selected>Select</option>
+                  <option value="usa">USA</option>
+                  <option value="Canada">Canada</option>
+                </select>
+              </div>
+              <div class="col">
+                <label class="form_label">
+                  City
+                  <input type="text" class="form_input" />
+                </label>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col">
+                <label class="form_label">
+                  Zip Code
+                  <input type="text" class="form_input" />
+                </label>
+              </div>
+              <div class="col">
+                <label class="form_label">
+                  Phone Number
+                  <input type="text" class="form_input" />
+                </label>
+              </div>
+            </div>
+            <button class="btn">Update</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
